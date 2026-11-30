@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-27",
- "cambio_usd_brl": 5.75,
+ "atualizado": "2026-11-30",
+ "cambio_usd_brl": 5.51,
  "leitura": {
-  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul subiu levemente em 26/11 (+0,04%), para R$ 80,78 por saca. O dólar caiu pela quarta sessão seguida (−1,23%) e fechou em R$ 5,75, o menor valor em duas semanas; com isso, a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) fica perto de R$ 115 por saca. A Conab estima a safra brasileira 2026/27 em cerca de 10,6 milhões de toneladas.",
-  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul subió levemente el 26/11 (+0,04%), a R$ 80,78 por bolsa. El dólar cayó por cuarta sesión seguida (−1,23%) y cerró en R$ 5,75, el menor valor en dos semanas; así, la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) queda cerca de R$ 115 por bolsa. Conab estima la cosecha brasileña 2026/27 en cerca de 10,6 millones de toneladas.",
-  "en": "The Cepea paddy rice indicator in Rio Grande do Sul edged up on Nov 26 (+0.04%) to R$ 80.78 per sack. The dollar fell for a fourth straight session (−1.23%) to close at R$ 5.75, its lowest in two weeks, leaving the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 115 per sack. Conab puts Brazil's 2026/27 crop at about 10.6 million tonnes."
+  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul subiu 1,06% em 27/11, para R$ 81,64 por saca. O dólar caiu cerca de 4% na sexta e fechou em R$ 5,51, após o anúncio do novo ministro da Fazenda; na semana, a queda foi de cerca de 7%. Com o real mais forte, a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) cai para perto de R$ 110 por saca, e o arroz gaúcho em dólar sobe para cerca de US$ 296 por tonelada.",
+  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul subió 1,06% el 27/11, a R$ 81,64 por bolsa. El dólar cayó cerca de 4% el viernes y cerró en R$ 5,51, tras el anuncio del nuevo ministro de Hacienda; en la semana, la baja fue de cerca de 7%. Con el real más fuerte, la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) baja a cerca de R$ 110 por bolsa, y el arroz gaúcho en dólares sube a cerca de US$ 296 por tonelada.",
+  "en": "The Cepea paddy rice indicator in Rio Grande do Sul rose 1.06% on Nov 27 to R$ 81.64 per sack. The dollar fell about 4% on Friday to close at R$ 5.51 after the new finance minister was announced, down about 7% on the week. With a stronger real, the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) drops to near R$ 110 per sack, and Rio Grande do Sul rice in dollars rises to about US$ 296 per tonne."
  },
  "abas": [
   {
@@ -27,11 +27,11 @@
       "es": "Bolsa de 50 kg",
       "en": "50 kg sack"
      },
-     "v": 80.78,
+     "v": 81.64,
      "dec": 2,
      "pre": "R$ ",
-     "var": 0.04,
-     "data": "26/11/2026",
+     "var": 1.06,
+     "data": "27/11/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -52,9 +52,9 @@
      "pre": "US$ ",
      "var": -0.58,
      "nota": {
-      "pt": "≈ R$ 115 por saca de 50 kg (paridade teórica)",
-      "es": "≈ R$ 115 por bolsa de 50 kg (paridad teórica)",
-      "en": "≈ R$ 115 per 50 kg sack (theoretical parity)"
+      "pt": "≈ R$ 110 por saca de 50 kg (paridade teórica)",
+      "es": "≈ R$ 110 por bolsa de 50 kg (paridad teórica)",
+      "en": "≈ R$ 110 per 50 kg sack (theoretical parity)"
      },
      "data": "09/11/2026",
      "fonte": "CME/CBOT, via USDA"
@@ -70,11 +70,11 @@
       "es": "Dólar comercial",
       "en": "Commercial dollar"
      },
-     "v": 5.75,
+     "v": 5.51,
      "dec": 2,
      "pre": "R$ ",
-     "var": -1.23,
-     "data": "26/11/2026",
+     "var": -4.04,
+     "data": "27/11/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
@@ -244,11 +244,11 @@
       "es": "RS · bolsa de 50 kg",
       "en": "RS · 50 kg sack"
      },
-     "v": 80.78,
+     "v": 81.64,
      "dec": 2,
      "pre": "R$ ",
-     "var": 0.04,
-     "data": "26/11/2026",
+     "var": 1.06,
+     "data": "27/11/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -368,12 +368,12 @@
         "es": "Indicador Cepea en dólares por tonelada",
         "en": "Cepea indicator in US$ per tonne"
        },
-       "v": 281,
+       "v": 296,
        "dec": 0,
        "pre": "US$ ",
        "suf": "/t",
        "aprox": true,
-       "data": "26/11/2026",
+       "data": "27/11/2026",
        "fonte": {
         "pt": "Cepea/Esalq · conversão pelo dólar",
         "es": "Cepea/Esalq · conversión al dólar",
@@ -669,6 +669,10 @@
   [
    "2026-11-26",
    80.78
+  ],
+  [
+   "2026-11-27",
+   81.64
   ]
  ]
 }
