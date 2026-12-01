@@ -31,7 +31,8 @@ Blog: 4 artigos em PT/ES/EN (o mais recente: safra de arroz 2026/27 com seção 
 - Tarefa agendada na nuvem: "Atualizar cotações do arroz (site Forgiarini) – dias úteis", seg–sex 7h41 (Brasília), commit "Atualização diária AAAA-MM-DD".
   Em 11/11 a rodada automática não publicou; a atualização foi feita à mão. Conferir se a de 12/11 publicou.
 
-## Termômetro do Arroz (enquete tipo "Polymarket", sem dinheiro)
+## Termômetro do Arroz (enquete tipo "Polymarket", sem dinheiro) — RETIRADO DO SITE em 01/12/2026
+- As 3 páginas foram desativadas no Squarespace (não excluídas) e os links saíram do menu e do rodapé. Para voltar: reativar as páginas (Configurações da página › Ativar página) e recolocar os links no código do rodapé.
 - Código: `termometro.js`; banco: `termometro/banco.sql` (já executado).
 - Supabase: projeto termometro-arroz, URL https://gwbxzscutlgjosewsayj.supabase.co, chave pública no `termometro.js`. Voto anônimo (sem cadastro), apelido opcional para o ranking, contato opcional visível só no Supabase (tabela `perfis`).
 - Encerrar pergunta: Supabase › Table Editor › `perguntas` › `status` = `encerrada` e `resposta` = `sim` ou `nao`.
