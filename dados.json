@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-11-30",
- "cambio_usd_brl": 5.51,
+ "atualizado": "2026-12-01",
+ "cambio_usd_brl": 5.57,
  "leitura": {
-  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul subiu 1,06% em 27/11, para R$ 81,64 por saca. O dólar caiu cerca de 4% na sexta e fechou em R$ 5,51, após o anúncio do novo ministro da Fazenda; na semana, a queda foi de cerca de 7%. Com o real mais forte, a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) cai para perto de R$ 110 por saca, e o arroz gaúcho em dólar sobe para cerca de US$ 296 por tonelada.",
-  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul subió 1,06% el 27/11, a R$ 81,64 por bolsa. El dólar cayó cerca de 4% el viernes y cerró en R$ 5,51, tras el anuncio del nuevo ministro de Hacienda; en la semana, la baja fue de cerca de 7%. Con el real más fuerte, la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) baja a cerca de R$ 110 por bolsa, y el arroz gaúcho en dólares sube a cerca de US$ 296 por tonelada.",
-  "en": "The Cepea paddy rice indicator in Rio Grande do Sul rose 1.06% on Nov 27 to R$ 81.64 per sack. The dollar fell about 4% on Friday to close at R$ 5.51 after the new finance minister was announced, down about 7% on the week. With a stronger real, the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) drops to near R$ 110 per sack, and Rio Grande do Sul rice in dollars rises to about US$ 296 per tonne."
+  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul subiu 0,21% em 30/11, para R$ 81,81 por saca, a segunda alta seguida. O dólar devolveu parte da queda da semana passada e fechou em R$ 5,57 (+0,95%); a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) fica perto de R$ 111 por saca. No campo, o Irga apontou 94,5% da área semeada no RS até 26/11.",
+  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul subió 0,21% el 30/11, a R$ 81,81 por bolsa, la segunda alza seguida. El dólar devolvió parte de la caída de la semana pasada y cerró en R$ 5,57 (+0,95%); la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) queda cerca de R$ 111 por bolsa. En el campo, Irga indicó 94,5% de la superficie sembrada en RS hasta el 26/11.",
+  "en": "The Cepea paddy rice indicator in Rio Grande do Sul rose 0.21% on Nov 30 to R$ 81.81 per sack, a second straight gain. The dollar gave back part of last week's drop and closed at R$ 5.57 (+0.95%), leaving the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 111 per sack. In the field, Irga reported 94.5% of Rio Grande do Sul's area planted as of Nov 26."
  },
  "abas": [
   {
@@ -27,11 +27,11 @@
       "es": "Bolsa de 50 kg",
       "en": "50 kg sack"
      },
-     "v": 81.64,
+     "v": 81.81,
      "dec": 2,
      "pre": "R$ ",
-     "var": 1.06,
-     "data": "27/11/2026",
+     "var": 0.21,
+     "data": "30/11/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -52,9 +52,9 @@
      "pre": "US$ ",
      "var": -0.58,
      "nota": {
-      "pt": "≈ R$ 110 por saca de 50 kg (paridade teórica)",
-      "es": "≈ R$ 110 por bolsa de 50 kg (paridad teórica)",
-      "en": "≈ R$ 110 per 50 kg sack (theoretical parity)"
+      "pt": "≈ R$ 111 por saca de 50 kg (paridade teórica)",
+      "es": "≈ R$ 111 por bolsa de 50 kg (paridad teórica)",
+      "en": "≈ R$ 111 per 50 kg sack (theoretical parity)"
      },
      "data": "09/11/2026",
      "fonte": "CME/CBOT, via USDA"
@@ -70,11 +70,11 @@
       "es": "Dólar comercial",
       "en": "Commercial dollar"
      },
-     "v": 5.51,
+     "v": 5.57,
      "dec": 2,
      "pre": "R$ ",
-     "var": -4.04,
-     "data": "27/11/2026",
+     "var": 0.95,
+     "data": "30/11/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
@@ -92,16 +92,16 @@
       "es": "Superficie sembrada 2026/27",
       "en": "Planted area 2026/27"
      },
-     "v": 75.7,
+     "v": 94.5,
      "dec": 1,
      "suf": "%",
      "chip": {
-      "pt": "652 mil ha",
-      "es": "652 mil ha",
-      "en": "652k ha"
+      "pt": "814 mil ha",
+      "es": "814 mil ha",
+      "en": "814k ha"
      },
      "tom": "nt",
-     "data": "05/11/2026",
+     "data": "26/11/2026",
      "fonte": "Irga"
     },
     {
@@ -244,11 +244,11 @@
       "es": "RS · bolsa de 50 kg",
       "en": "RS · 50 kg sack"
      },
-     "v": 81.64,
+     "v": 81.81,
      "dec": 2,
      "pre": "R$ ",
-     "var": 1.06,
-     "data": "27/11/2026",
+     "var": 0.21,
+     "data": "30/11/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -368,12 +368,12 @@
         "es": "Indicador Cepea en dólares por tonelada",
         "en": "Cepea indicator in US$ per tonne"
        },
-       "v": 296,
+       "v": 294,
        "dec": 0,
        "pre": "US$ ",
        "suf": "/t",
        "aprox": true,
-       "data": "27/11/2026",
+       "data": "30/11/2026",
        "fonte": {
         "pt": "Cepea/Esalq · conversão pelo dólar",
         "es": "Cepea/Esalq · conversión al dólar",
@@ -673,6 +673,10 @@
   [
    "2026-11-27",
    81.64
+  ],
+  [
+   "2026-11-30",
+   81.81
   ]
  ]
 }
