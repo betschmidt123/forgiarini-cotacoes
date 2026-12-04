@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-03",
- "cambio_usd_brl": 5.59,
+ "atualizado": "2026-12-04",
+ "cambio_usd_brl": 5.69,
  "leitura": {
-  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul recuou 0,31% em 02/12, para R$ 81,36 por saca, a segunda queda seguida. O dólar ficou estável (+0,01%) e fechou em R$ 5,59, após o PIB do 3º trimestre e leilões do Banco Central; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) segue perto de R$ 112 por saca. No campo, o último boletim do Irga (26/11) aponta 94,5% da área semeada no RS.",
-  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul bajó 0,31% el 02/12, a R$ 81,36 por bolsa, la segunda caída seguida. El dólar quedó estable (+0,01%) y cerró en R$ 5,59, tras el PIB del 3.er trimestre y subastas del Banco Central; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) sigue cerca de R$ 112 por bolsa. En el campo, el último boletín de Irga (26/11) indica 94,5% de la superficie sembrada en RS.",
-  "en": "The Cepea paddy rice indicator in Rio Grande do Sul fell 0.31% on Dec 2 to R$ 81.36 per sack, a second straight decline. The dollar was flat (+0.01%) at R$ 5.59 after third-quarter GDP data and central bank auctions, keeping the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 112 per sack. In the field, Irga's latest report (Nov 26) shows 94.5% of Rio Grande do Sul's area planted."
+  "pt": "O dólar subiu 1,77% em 03/12 e fechou em R$ 5,69, com tensão fiscal e juros altos nos EUA; com isso, a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) sobe para perto de R$ 114 por saca. O indicador Cepea do arroz em casca no RS de 03/12 ainda não foi divulgado; o último, de 02/12, foi R$ 81,36 por saca (−0,31%). No campo, o último boletim do Irga (26/11) aponta 94,5% da área semeada.",
+  "es": "El dólar subió 1,77% el 03/12 y cerró en R$ 5,69, con tensión fiscal y tasas altas en EE. UU.; así, la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) sube a cerca de R$ 114 por bolsa. El indicador Cepea del arroz con cáscara en RS del 03/12 aún no fue divulgado; el último, del 02/12, fue R$ 81,36 por bolsa (−0,31%). En el campo, el último boletín de Irga (26/11) indica 94,5% de la superficie sembrada.",
+  "en": "The dollar rose 1.77% on Dec 3 to close at R$ 5.69 on fiscal worries and high US yields, lifting the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) to near R$ 114 per sack. The Cepea paddy rice indicator for Rio Grande do Sul for Dec 3 has not been released yet; the latest, for Dec 2, was R$ 81.36 per sack (−0.31%). In the field, Irga's latest report (Nov 26) shows 94.5% of the area planted."
  },
  "abas": [
   {
@@ -52,9 +52,9 @@
      "pre": "US$ ",
      "var": -0.58,
      "nota": {
-      "pt": "≈ R$ 112 por saca de 50 kg (paridade teórica)",
-      "es": "≈ R$ 112 por bolsa de 50 kg (paridad teórica)",
-      "en": "≈ R$ 112 per 50 kg sack (theoretical parity)"
+      "pt": "≈ R$ 114 por saca de 50 kg (paridade teórica)",
+      "es": "≈ R$ 114 por bolsa de 50 kg (paridad teórica)",
+      "en": "≈ R$ 114 per 50 kg sack (theoretical parity)"
      },
      "data": "09/11/2026",
      "fonte": "CME/CBOT, via USDA"
@@ -70,11 +70,11 @@
       "es": "Dólar comercial",
       "en": "Commercial dollar"
      },
-     "v": 5.59,
+     "v": 5.69,
      "dec": 2,
      "pre": "R$ ",
-     "var": 0.01,
-     "data": "02/12/2026",
+     "var": 1.77,
+     "data": "03/12/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
