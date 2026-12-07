@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-04",
- "cambio_usd_brl": 5.69,
+ "atualizado": "2026-12-07",
+ "cambio_usd_brl": 5.71,
  "leitura": {
-  "pt": "O dólar subiu 1,77% em 03/12 e fechou em R$ 5,69, com tensão fiscal e juros altos nos EUA; com isso, a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) sobe para perto de R$ 114 por saca. O indicador Cepea do arroz em casca no RS de 03/12 ainda não foi divulgado; o último, de 02/12, foi R$ 81,36 por saca (−0,31%). No campo, o último boletim do Irga (26/11) aponta 94,5% da área semeada.",
-  "es": "El dólar subió 1,77% el 03/12 y cerró en R$ 5,69, con tensión fiscal y tasas altas en EE. UU.; así, la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) sube a cerca de R$ 114 por bolsa. El indicador Cepea del arroz con cáscara en RS del 03/12 aún no fue divulgado; el último, del 02/12, fue R$ 81,36 por bolsa (−0,31%). En el campo, el último boletín de Irga (26/11) indica 94,5% de la superficie sembrada.",
-  "en": "The dollar rose 1.77% on Dec 3 to close at R$ 5.69 on fiscal worries and high US yields, lifting the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) to near R$ 114 per sack. The Cepea paddy rice indicator for Rio Grande do Sul for Dec 3 has not been released yet; the latest, for Dec 2, was R$ 81.36 per sack (−0.31%). In the field, Irga's latest report (Nov 26) shows 94.5% of the area planted."
+  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul fechou a semana em R$ 81,48 por saca em 04/12 (−0,16% no dia). O dólar subiu pelo quinto pregão seguido e fechou em R$ 5,71 (+0,39%), com alta de cerca de 3,5% na semana, à espera do pacote fiscal; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) fica perto de R$ 114 por saca. No campo, o último boletim do Irga (26/11) aponta 94,5% da área semeada no RS.",
+  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul cerró la semana en R$ 81,48 por bolsa el 04/12 (−0,16% en el día). El dólar subió por quinta sesión seguida y cerró en R$ 5,71 (+0,39%), con alza de cerca de 3,5% en la semana, a la espera del paquete fiscal; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) queda cerca de R$ 114 por bolsa. En el campo, el último boletín de Irga (26/11) indica 94,5% de la superficie sembrada en RS.",
+  "en": "The Cepea paddy rice indicator in Rio Grande do Sul ended the week at R$ 81.48 per sack on Dec 4 (−0.16% on the day). The dollar rose for a fifth straight session to close at R$ 5.71 (+0.39%), up about 3.5% on the week ahead of the fiscal package, leaving the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 114 per sack. In the field, Irga's latest report (Nov 26) shows 94.5% of Rio Grande do Sul's area planted."
  },
  "abas": [
   {
@@ -27,11 +27,11 @@
       "es": "Bolsa de 50 kg",
       "en": "50 kg sack"
      },
-     "v": 81.36,
+     "v": 81.48,
      "dec": 2,
      "pre": "R$ ",
-     "var": -0.31,
-     "data": "02/12/2026",
+     "var": -0.16,
+     "data": "04/12/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -70,11 +70,11 @@
       "es": "Dólar comercial",
       "en": "Commercial dollar"
      },
-     "v": 5.69,
+     "v": 5.71,
      "dec": 2,
      "pre": "R$ ",
-     "var": 1.77,
-     "data": "03/12/2026",
+     "var": 0.39,
+     "data": "04/12/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
@@ -244,11 +244,11 @@
       "es": "RS · bolsa de 50 kg",
       "en": "RS · 50 kg sack"
      },
-     "v": 81.36,
+     "v": 81.48,
      "dec": 2,
      "pre": "R$ ",
-     "var": -0.31,
-     "data": "02/12/2026",
+     "var": -0.16,
+     "data": "04/12/2026",
      "fonte": "Cepea/Esalq"
     },
     {
@@ -368,12 +368,12 @@
         "es": "Indicador Cepea en dólares por tonelada",
         "en": "Cepea indicator in US$ per tonne"
        },
-       "v": 291,
+       "v": 285,
        "dec": 0,
        "pre": "US$ ",
        "suf": "/t",
        "aprox": true,
-       "data": "02/12/2026",
+       "data": "04/12/2026",
        "fonte": {
         "pt": "Cepea/Esalq · conversão pelo dólar",
         "es": "Cepea/Esalq · conversión al dólar",
@@ -685,6 +685,10 @@
   [
    "2026-12-02",
    81.36
+  ],
+  [
+   "2026-12-04",
+   81.48
   ]
  ]
 }
