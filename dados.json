@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "cambio_usd_brl": 5.66,
  "leitura": {
-  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul fechou a semana em R$ 80,63 por saca em 18/12 (+0,01% no dia). O dólar caiu 0,32% na sexta e fechou em R$ 5,66, com queda de cerca de 1,6% na semana; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) fica perto de R$ 113 por saca, e o arroz gaúcho em dólar sobe para cerca de US$ 285 por tonelada. No campo, a Emater/RS informou em 10/12 que a semeadura está praticamente concluída; o último percentual do Irga (26/11) é de 94,5% da área.",
-  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul cerró la semana en R$ 80,63 por bolsa el 18/12 (+0,01% en el día). El dólar cayó 0,32% el viernes y cerró en R$ 5,66, con una baja de cerca de 1,6% en la semana; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) queda cerca de R$ 113 por bolsa, y el arroz gaúcho en dólares sube a cerca de US$ 285 por tonelada. En el campo, Emater/RS informó el 10/12 que la siembra está prácticamente concluida; el último porcentaje de Irga (26/11) es 94,5% de la superficie.",
-  "en": "The Cepea paddy rice indicator in Rio Grande do Sul ended the week at R$ 80.63 per sack on Dec 18 (+0.01% on the day). The dollar fell 0.32% on Friday to close at R$ 5.66, down about 1.6% on the week, leaving the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 113 per sack and lifting Rio Grande do Sul rice in dollars to about US$ 285 per tonne. In the field, Emater/RS said on Dec 10 that planting is practically complete; Irga's latest figure (Nov 26) is 94.5% of the area."
+  "pt": "O dólar ficou praticamente estável em 21/12 (−0,07%) e fechou em R$ 5,66, num pregão de pouca liquidez com a proximidade do Natal; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) segue perto de R$ 113 por saca. O indicador Cepea do arroz em casca no RS de 21/12 ainda não foi divulgado; o último, de 18/12, foi R$ 80,63 por saca (+0,01%). No campo, a Emater/RS informou em 10/12 que a semeadura está praticamente concluída; o último percentual do Irga (26/11) é de 94,5% da área.",
+  "es": "El dólar quedó prácticamente estable el 21/12 (−0,07%) y cerró en R$ 5,66, en una sesión de poca liquidez por la cercanía de Navidad; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) sigue cerca de R$ 113 por bolsa. El indicador Cepea del arroz con cáscara en RS del 21/12 aún no fue divulgado; el último, del 18/12, fue R$ 80,63 por bolsa (+0,01%). En el campo, Emater/RS informó el 10/12 que la siembra está prácticamente concluida; el último porcentaje de Irga (26/11) es 94,5% de la superficie.",
+  "en": "The dollar was nearly flat on Dec 21 (−0.07%) at R$ 5.66 in thin pre-Christmas trading, keeping the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 113 per sack. The Cepea paddy rice indicator for Rio Grande do Sul for Dec 21 has not been released yet; the latest, for Dec 18, was R$ 80.63 per sack (+0.01%). In the field, Emater/RS said on Dec 10 that planting is practically complete; Irga's latest figure (Nov 26) is 94.5% of the area."
  },
  "abas": [
   {
@@ -73,8 +73,8 @@
      "v": 5.66,
      "dec": 2,
      "pre": "R$ ",
-     "var": -0.32,
-     "data": "18/12/2026",
+     "var": -0.07,
+     "data": "21/12/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
