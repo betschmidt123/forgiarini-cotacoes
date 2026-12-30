@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "cambio_usd_brl": 5.68,
  "leitura": {
-  "pt": "O indicador Cepea do arroz em casca no Rio Grande do Sul seguiu em R$ 80,63 por saca em 28/12, sem variação no fim de ano. O dólar subiu 0,57% e fechou em R$ 5,68, com investidores reagindo à ofensiva dos EUA contra Cuba e à expectativa de juros americanos mais altos; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) fica perto de R$ 114 por saca. A B3 tem pregões até 30/12 e reabre em 04/01.",
-  "es": "El indicador Cepea del arroz con cáscara en Rio Grande do Sul siguió en R$ 80,63 por bolsa el 28/12, sin variación en el fin de año. El dólar subió 0,57% y cerró en R$ 5,68, con inversores reaccionando a la ofensiva de EE. UU. contra Cuba y a la expectativa de tasas estadounidenses más altas; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) queda cerca de R$ 114 por bolsa. La B3 opera hasta el 30/12 y reabre el 04/01.",
-  "en": "The Cepea paddy rice indicator in Rio Grande do Sul held at R$ 80.63 per sack on Dec 28, unchanged over the year-end. The dollar rose 0.57% to close at R$ 5.68 as investors reacted to the US offensive against Cuba and expectations of higher US rates, leaving the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 114 per sack. B3 trades through Dec 30 and reopens on Jan 4."
+  "pt": "O dólar ficou praticamente estável em 29/12 (−0,03%) e fechou em R$ 5,68, num pregão de pouca liquidez às vésperas do Ano Novo; a paridade teórica do arroz de Chicago (jan/27, US$ 18,15) segue perto de R$ 114 por saca. O indicador Cepea do arroz em casca no RS de 29/12 ainda não foi divulgado; o último, de 28/12, foi R$ 80,63 por saca, sem variação. A B3 tem o último pregão do ano em 30/12 e reabre em 04/01.",
+  "es": "El dólar quedó prácticamente estable el 29/12 (−0,03%) y cerró en R$ 5,68, en una sesión de poca liquidez en la víspera de Año Nuevo; la paridad teórica del arroz de Chicago (ene/27, US$ 18,15) sigue cerca de R$ 114 por bolsa. El indicador Cepea del arroz con cáscara en RS del 29/12 aún no fue divulgado; el último, del 28/12, fue R$ 80,63 por bolsa, sin variación. La B3 tiene su última sesión del año el 30/12 y reabre el 04/01.",
+  "en": "The dollar was nearly flat on Dec 29 (−0.03%) at R$ 5.68 in thin pre-New Year trading, keeping the theoretical parity of Chicago rough rice (Jan 27, US$ 18.15) near R$ 114 per sack. The Cepea paddy rice indicator for Rio Grande do Sul for Dec 29 has not been released yet; the latest, for Dec 28, was R$ 80.63 per sack, unchanged. B3's last session of the year is Dec 30, and it reopens on Jan 4."
  },
  "abas": [
   {
@@ -73,8 +73,8 @@
      "v": 5.68,
      "dec": 2,
      "pre": "R$ ",
-     "var": 0.57,
-     "data": "28/12/2026",
+     "var": -0.03,
+     "data": "29/12/2026",
      "fonte": {
       "pt": "Fechamento",
       "es": "Cierre",
